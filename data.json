@@ -1,0 +1,40 @@
+{
+    "proceed_count": 6,
+    "exit_count": 5,
+    "logs": [
+        {
+            "timestamp": "2026-06-12 22:35:58",
+            "reason": "Quick Research"
+        },
+        {
+            "timestamp": "2026-06-12 22:41:19",
+            "reason": "Important Communication"
+        },
+        {
+            "timestamp": "2026-06-12 22:52:36",
+            "reason": "Quick Research",
+            "app_triggered": "Manual Launch"
+        },
+        {
+            "timestamp": "2026-06-12 22:53:56",
+            "reason": "Quick Research",
+            "app_triggered": "Spotify.exe"
+        },
+        {
+            "timestamp": "2026-06-12 22:57:01",
+            "reason": "Quick Research",
+            "app_triggered": "spotify.exe"
+        },
+        {
+            "timestamp": "2026-06-12 23:00:45",
+            "reason": "Quick Research",
+            "app_triggered": "spotify.exe"
+        }
+    ],
+    "settings": {
+        "allow_bypass": false,
+        "blacklist": [
+            "spotify.exe"
+        ]
+    }
+}
